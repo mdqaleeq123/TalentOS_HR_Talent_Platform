@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="1190" viewBox="0 0 1500 1190">
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#101934"/><stop offset="1" stop-color="#26235a"/></linearGradient></defs>
+<rect width="1500" height="1190" fill="#f5f7fc"/>
+<rect width="1500" height="173" fill="url(#bg)"/>
+<text x="72" y="58" font-family="Arial" font-size="16" fill="#8ef1d4" font-weight="bold" letter-spacing="2">TALENTOS  /  ARCHITECTURE BLUEPRINT</text>
+<text x="72" y="113" font-family="Arial" font-size="39" font-weight="bold" fill="#ffffff">One platform. Eight digital employees.</text>
+<text x="73" y="147" font-family="Arial" font-size="16" fill="#b3c1e9">Five business verticals  •  Four operating stages  •  One shared data layer</text>
+<rect x="64" y="210" width="1372" height="174" rx="22" fill="#ffffff" stroke="#e1e5f1"/>
+<rect x="64" y="210" width="12" height="174" rx="6" fill="#5c51de"/>
+<text x="100" y="250" font-family="Arial" font-size="16" font-weight="bold" fill="#5c51de">STAGE 01 · GROWTH POD</text>
+<rect x="100" y="270" width="362" height="86" rx="16" fill="#f5f6fc"/>
+<text x="119" y="301" font-family="Arial" font-size="14" font-weight="bold" fill="#5c51de">EMP-01</text>
+<text x="119" y="331" font-family="Arial" font-size="16" font-weight="bold" fill="#1a2850">Multi-Channel Lead Generator</text>
+<rect x="484" y="270" width="362" height="86" rx="16" fill="#f5f6fc"/>
+<text x="503" y="301" font-family="Arial" font-size="14" font-weight="bold" fill="#5c51de">EMP-02</text>
+<text x="503" y="331" font-family="Arial" font-size="16" font-weight="bold" fill="#1a2850">Company &amp; University Outreach</text>
+<path d="M750 390v27" stroke="#8090c5" stroke-width="3" stroke-dasharray="5,5"/>
+<polygon points="744,412 756,412 750,422" fill="#8090c5"/>
+<rect x="64" y="428" width="1372" height="174" rx="22" fill="#ffffff" stroke="#e1e5f1"/>
+<rect x="64" y="428" width="12" height="174" rx="6" fill="#3c8cce"/>
+<text x="100" y="468" font-family="Arial" font-size="16" font-weight="bold" fill="#3c8cce">STAGE 02 · PRODUCT TECH POD</text>
+<rect x="100" y="488" width="362" height="86" rx="16" fill="#f5f6fc"/>
+<text x="119" y="519" font-family="Arial" font-size="14" font-weight="bold" fill="#3c8cce">EMP-03</text>
+<text x="119" y="549" font-family="Arial" font-size="16" font-weight="bold" fill="#1a2850">Graphics &amp; UI/UX</text>
+<rect x="484" y="488" width="362" height="86" rx="16" fill="#f5f6fc"/>
+<text x="503" y="519" font-family="Arial" font-size="14" font-weight="bold" fill="#3c8cce">EMP-04</text>
+<text x="503" y="549" font-family="Arial" font-size="16" font-weight="bold" fill="#1a2850">Frontend &amp; Portal</text>
+<rect x="868" y="488" width="362" height="86" rx="16" fill="#f5f6fc"/>
+<text x="887" y="519" font-family="Arial" font-size="14" font-weight="bold" fill="#3c8cce">EMP-05</text>
+<text x="887" y="549" font-family="Arial" font-size="16" font-weight="bold" fill="#1a2850">Backend, API &amp; DB</text>
+<path d="M750 608v27" stroke="#8090c5" stroke-width="3" stroke-dasharray="5,5"/>
+<polygon points="744,630 756,630 750,640" fill="#8090c5"/>
+<rect x="64" y="646" width="1372" height="174" rx="22" fill="#ffffff" stroke="#e1e5f1"/>
+<rect x="64" y="646" width="12" height="174" rx="6" fill="#27a694"/>
+<text x="100" y="686" font-family="Arial" font-size="16" font-weight="bold" fill="#27a694">STAGE 03 · SCREENING &amp; INTERVIEW POD</text>
+<rect x="100" y="706" width="362" height="86" rx="16" fill="#f5f6fc"/>
+<text x="119" y="737" font-family="Arial" font-size="14" font-weight="bold" fill="#27a694">EMP-06</text>
+<text x="119" y="767" font-family="Arial" font-size="16" font-weight="bold" fill="#1a2850">CV &amp; Talent Flow</text>
+<rect x="484" y="706" width="362" height="86" rx="16" fill="#f5f6fc"/>
+<text x="503" y="737" font-family="Arial" font-size="14" font-weight="bold" fill="#27a694">EMP-07</text>
+<text x="503" y="767" font-family="Arial" font-size="16" font-weight="bold" fill="#1a2850">Interview Operations</text>
+<path d="M750 826v27" stroke="#8090c5" stroke-width="3" stroke-dasharray="5,5"/>
+<polygon points="744,848 756,848 750,858" fill="#8090c5"/>
+<rect x="64" y="864" width="1372" height="174" rx="22" fill="#ffffff" stroke="#e1e5f1"/>
+<rect x="64" y="864" width="12" height="174" rx="6" fill="#d29147"/>
+<text x="100" y="904" font-family="Arial" font-size="16" font-weight="bold" fill="#d29147">STAGE 04 · PLACEMENT &amp; TRAINING</text>
+<rect x="100" y="924" width="362" height="86" rx="16" fill="#f5f6fc"/>
+<text x="119" y="955" font-family="Arial" font-size="14" font-weight="bold" fill="#d29147">EMP-08</text>
+<text x="119" y="985" font-family="Arial" font-size="16" font-weight="bold" fill="#1a2850">Placement &amp; Training Coordinator</text>
+<rect x="64" y="1100" width="1372" height="65" rx="16" fill="#eaeafe"/>
+<text x="90" y="1127" font-family="Arial" font-size="16" fill="#473db1" font-weight="bold">SHARED DATA &amp; GOVERNANCE</text>
+<text x="90" y="1150" font-family="Arial" font-size="14" fill="#576184">8 blueprint database tables • Super Admin • Company Portal • University Portal • Candidate Workspace • Human Approval Gates</text>
+</svg>

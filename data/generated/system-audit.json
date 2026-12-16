@@ -1,0 +1,16 @@
+{
+  "timestamp": "2026-11-27 14:19:51",
+  "status": "healthy",
+  "foreign_key_issues": 0,
+  "counts": {
+    "b2b_university_leads": 11,
+    "organizations": 6,
+    "jobs_and_training_tracks": 10,
+    "candidates_talent_flow": 24,
+    "ai_interviews": 12,
+    "training_certifications": 7,
+    "agent_task_logs": 15,
+    "billing_and_placements": 7
+  },
+  "note": "Local SQLite demo; PostgreSQL is the production target."
+}

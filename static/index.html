@@ -1,0 +1,32 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#101a3f"><title>TalentOS — Autonomous HR & Talent Platform</title><link rel="stylesheet" href="/static/styles.css"><link rel="icon" href="/static/favicon.svg" type="image/svg+xml"></head>
+<body>
+ <div id="login" class="login-overlay" hidden>
+  <div class="login-glow g1"></div><div class="login-glow g2"></div>
+  <div class="login-card">
+   <div class="login-logo"><span class="brand-mark">✳</span><span>TALENT<span class="brand-em">OS</span></span></div>
+   <div class="eyebrow"><span class="pulse-dot"></span> NEXT-GENERATION RECRUITMENT OPERATING SYSTEM</div>
+   <h1>Build a better<br><em>future of work.</em></h1>
+   <p>One platform. Five business verticals. Eight digital employees. Manage your entire talent ecosystem from one beautiful workspace.</p>
+   <form id="login-form"><label class="field-label" for="email">Email address</label><input id="email" name="email" type="email" value="admin@talentos.demo" required autocomplete="username"><label class="field-label" for="password">Password</label><input id="password" name="password" type="password" value="Demo2026!" required autocomplete="current-password"><button class="btn btn-primary login-submit" type="submit">Enter your workspace <span>↗</span></button></form>
+   <div class="demo-select-label">QUICK ACCESS · DEMO PROFILES</div>
+   <div class="demo-profiles"><button type="button" data-demo="admin@talentos.demo">Admin</button><button type="button" data-demo="company@talentos.demo">Company</button><button type="button" data-demo="university@talentos.demo">University</button><button type="button" data-demo="candidate@talentos.demo">Candidate</button></div>
+   <div class="login-foot"><span class="mini-dot"></span> All data is fictional. Local demonstration only.</div>
+  </div>
+  <div class="login-side"><div class="login-orbit o1"></div><div class="login-orbit o2"></div><div class="login-feature"><span class="login-feature-top">WORKFORCE INTELLIGENCE // 2026</span><div class="orbit-core">✳</div><div class="login-stat-num">08 <small>AI workstreams</small></div><span>Recruitment • Interviews • Placements</span></div><div class="login-grid"></div></div>
+ </div>
+ <div id="app" class="app-shell" hidden>
+  <aside class="sidebar" id="sidebar"><div class="side-logo"><div class="brand-mark">✳</div><div class="brand-word">Talent<span>OS</span><small>HR INTELLIGENCE PLATFORM</small></div><button class="side-collapse" id="sidebar-collapse" title="Collapse menu">◂</button></div>
+   <div class="workspace-box"><div class="workspace-avatar">T</div><div class="workspace-names"><strong>TalentOS Workspace</strong><small>Autonomous HR Platform</small></div><span class="workspace-arrows">⌄</span></div>
+   <div class="sidebar-menu" id="sidebar-menu"></div>
+   <div class="sidebar-bottom"><div class="support-card"><div class="support-icon">✦</div><strong>8 agents at work.</strong><p>Run workflows, review outputs and keep people in control.</p><button data-page="agents">Explore agents <span>↗</span></button></div><div class="sidebar-profile"><span class="profile-avatar" id="side-profile-avatar">AD</span><div><strong id="side-profile-name">Super Admin</strong><small id="side-profile-role">Administrator</small></div><button id="logout-side" title="Sign out">↗</button></div></div>
+  </aside>
+  <div class="main-wrap">
+   <header class="topbar"><div class="top-left"><button id="mobile-menu" class="mobile-menu" aria-label="Toggle navigation">☰</button><div class="breadcrumbs"><span>Workspace</span><span class="crumb-sep">/</span><strong id="crumb-title">Overview</strong></div></div><div class="top-right"><span class="status-indicator"><i></i> Local Demo</span><button class="top-icon" id="top-help" title="Project information">?</button><div class="top-profile" id="top-profile">AD</div></div></header>
+   <main id="content" class="main-content"></main>
+   <footer class="site-footer">TALENTOS © 2026 <span>·</span> Eight-Agent HR & Talent Blueprint <span>·</span> Fictional demo records, human-review required</footer>
+  </div>
+ </div>
+ <div id="modal-backdrop" class="modal-backdrop" hidden><div class="modal" role="dialog" aria-modal="true"><div class="modal-header"><div><div class="eyebrow" id="modal-eyebrow">WORKSPACE ACTION</div><h2 id="modal-title">Add record</h2></div><button id="modal-close" class="icon-x" aria-label="Close">×</button></div><div id="modal-body"></div></div></div>
+ <div id="toast-zone" class="toast-zone" aria-live="polite"></div>
+ <script src="/static/app.js" defer></script>
+</body></html>
